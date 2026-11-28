@@ -1,6 +1,6 @@
 #spelarprofil
 
-**Senast uppdaterad:** 2026-11-28 *22:00*
+**Senast uppdaterad:** 2026-11-28 *23:00*
 **Info in-game:** `/h player KlussiAreCool`
 
 ---
