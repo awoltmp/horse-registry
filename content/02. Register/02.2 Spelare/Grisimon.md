@@ -1,6 +1,6 @@
 #spelarprofil
 
-**Senast uppdaterad:** 2026-11-30 *23:00*
+**Senast uppdaterad:** 2026-12-01 *00:00*
 **Info in-game:** `/h player Grisimon`
 
 ---
