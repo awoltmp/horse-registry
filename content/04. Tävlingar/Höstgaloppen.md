@@ -1,5 +1,5 @@
 # Höstgaloppen
 
-**Senast uppdaterad:** 2026-12-01 *23:00*
+**Senast uppdaterad:** 2026-12-02 *00:00*
 
 **Gren:** Kapplöpning
