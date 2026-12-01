@@ -1,5 +1,5 @@
 # E
 
-**Senast uppdaterad:** 2026-12-01 *01:00*
+**Senast uppdaterad:** 2026-12-01 *10:00*
 
 Minsta genetiska poäng: **28 %**.
