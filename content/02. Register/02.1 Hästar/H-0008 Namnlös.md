@@ -17,7 +17,7 @@ tags:
 
 #hästprofil
 
-**Senast uppdaterad:** 2026-12-02 *23:00*
+**Senast uppdaterad:** 2026-12-03 *00:00*
 **Info in-game:** `/h paper H-0008`
 # H-0008 Namnlös
 
