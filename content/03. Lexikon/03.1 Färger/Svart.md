@@ -1,3 +1,3 @@
 # Svart
 
-**Senast uppdaterad:** 2026-12-02 *22:00*
+**Senast uppdaterad:** 2026-12-02 *23:00*
