@@ -1,6 +1,6 @@
 #hästregister
 
-**Senast uppdaterad:** 2026-12-03 *23:00*
+**Senast uppdaterad:** 2026-12-04 *00:00*
 
 # Hästregistret
 
