@@ -1,5 +1,5 @@
 # Dressyrcupen
 
-**Senast uppdaterad:** 2026-12-04 *01:00*
+**Senast uppdaterad:** 2026-12-04 *10:00*
 
 **Gren:** Dressyr
