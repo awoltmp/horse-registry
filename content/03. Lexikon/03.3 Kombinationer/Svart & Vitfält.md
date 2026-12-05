@@ -1,3 +1,3 @@
 # Svart & Vitfält
 
-**Senast uppdaterad:** 2026-12-05 *23:00*
+**Senast uppdaterad:** 2026-12-06 *00:00*
