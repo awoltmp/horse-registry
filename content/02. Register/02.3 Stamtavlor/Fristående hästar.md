@@ -5,7 +5,7 @@ cssclasses:
 
 #stamtavla
 
-**Senast uppdaterad:** 2026-12-06 *00:00*
+**Senast uppdaterad:** 2026-12-06 *01:00*
 
 # Fristående hästar
 
