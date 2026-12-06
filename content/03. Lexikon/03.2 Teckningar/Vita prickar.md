@@ -1,3 +1,3 @@
 # Vita prickar
 
-**Senast uppdaterad:** 2026-12-06 *10:00*
+**Senast uppdaterad:** 2026-12-06 *11:00*
