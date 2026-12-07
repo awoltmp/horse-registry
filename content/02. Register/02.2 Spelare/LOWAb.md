@@ -1,6 +1,6 @@
 #spelarprofil
 
-**Senast uppdaterad:** 2026-12-07 *01:00*
+**Senast uppdaterad:** 2026-12-07 *10:00*
 **Info in-game:** `/h player LOWAb`
 
 ---
