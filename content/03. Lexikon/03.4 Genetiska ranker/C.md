@@ -1,5 +1,5 @@
 # C
 
-**Senast uppdaterad:** 2026-12-08 *10:00*
+**Senast uppdaterad:** 2026-12-08 *11:00*
 
 Minsta genetiska poäng: **55 %**.
