@@ -1,6 +1,6 @@
 #spelarprofil
 
-**Senast uppdaterad:** 2026-12-08 *23:00*
+**Senast uppdaterad:** 2026-12-09 *00:00*
 **Info in-game:** `/h player swedishbreadd`
 
 ---
